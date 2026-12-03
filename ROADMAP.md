@@ -13,6 +13,8 @@
 * Add clear data button to frontpage, maybe?
 * Extract client core rust code into library.
 * URL preview of OG-stuff
+* delete messages / threads
+* quick emoji shortcuts - show N most used emojis to send with a click. Opt-in? Might need options-panel to not clutter the app.
 
 ## Feasible?
 * RCS-support - this might not be possible at all. If not, we need to communicate that somehow, maybe.
